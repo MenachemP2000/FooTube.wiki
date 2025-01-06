@@ -8,11 +8,11 @@ Welcome to the FooTube wiki!
 
 ### Preperations of the web app and server:
 
-![alt text](proofs/Screenshot_87.png)
-![alt text](proofs/Screenshot_88.png)
-![alt text](proofs/Screenshot_89.png)
-![alt text](proofs/Screenshot_90.png)
-![alt text](proofs/Screenshot_91.png)
+![alt text](wiki/proofs/Screenshot_87.png)
+![alt text](wiki/proofs/Screenshot_88.png)
+![alt text](wiki/proofs/Screenshot_89.png)
+![alt text](wiki/proofs/Screenshot_90.png)
+![alt text](wiki/proofs/Screenshot_91.png)
 
 ### Set up the TCP server:
 
