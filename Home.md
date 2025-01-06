@@ -7,7 +7,7 @@ Welcome to the FooTube wiki!
 (All the steps are in the README file at the beaggining of the repository)
 
 ### Preperations of the web app and server:
-<img width="960" alt="Screenshot_87" src="https://github.com/MenachemP2000/FooTube/tree/main/wiki/proofs/Screenshot_87.png" />
+<img width="960" alt="Screenshot_87" src="https://github.com/MenachemP2000/FooTube/blob/main/wiki/proofs/Screenshot_87.png" />
 
 
 
